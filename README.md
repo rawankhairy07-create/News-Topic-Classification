@@ -98,5 +98,5 @@ We used LIME on RoBERTa-base for one correctly classified article and one wrongl
 ## Saved Models links
 1.DistelBert:(https://drive.google.com/drive/folders/1USHnWULTdmfKnA7G2MtkCN2M1qX9lPqu?usp=drive_link)
 
-2.electra:(
+2.electra:(https://drive.google.com/drive/folders/1NeEEmxDm31Ja4WTLjk1-0ATW4acGtsZC?usp=drive_link)
 
