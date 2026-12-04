@@ -94,7 +94,7 @@ We used LIME on RoBERTa-base for one correctly classified article and one wrongl
 
 4.Sama Essam Ewis|931240162|
 
-5.Omar Mohamed
+5.Omar Mohamed Mostafa|931240240|
 ## Saved Models links
 1.DistelBert:(https://drive.google.com/drive/folders/1USHnWULTdmfKnA7G2MtkCN2M1qX9lPqu?usp=drive_link)
 
@@ -104,6 +104,6 @@ We used LIME on RoBERTa-base for one correctly classified article and one wrongl
 
 4.Bert:()
 
-5.MiniLM:()
+5.MiniLM:(https://drive.google.com/drive/folders/1_JcgAq0GHtMY0wuJari6k80bAfoHD8fY?usp=sharing)
 
 
