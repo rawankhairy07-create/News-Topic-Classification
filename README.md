@@ -77,15 +77,17 @@ Comparison summary: accuracy is similar across models, so size and speed decide 
 
 ## 9. Explainability Examples
 We used LIME on RoBERTa-base for one correctly classified article and one wrongly classified article. LIME shows which words pushed the prediction toward a class.
-
-![LIME explanations for RoBERTa-base: correct example (top) and wrong example (bottom)](docs/Roberta_Lime.jpeg)
 ### LIME Explanation (Roberta)
+![LIME explanations for RoBERTa-base: correct example (top) and wrong example (bottom)](docs/Roberta_Lime.jpeg)
+
 **Correct example (true: Sports, predicted: Sports).** The model gave 0.94 probability to Sports. LIME shows that the words "cricket" (0.49), "Australia" (0.25) and "series" (0.20) pushed the prediction most strongly toward Sports. These are clear sports words, so the model is right for the right reason. Only a few neutral words such as "month" and "own" pushed slightly against Sports (about 0.10 each).
 
 **Wrong example (true: World, predicted: Business).** The model gave 0.49 to Business and 0.42 to World, so it was not confident. This is a news article about China's inflation, which sits between World and Business. Words like "October", "rate", "sharply" and "economy" pushed the prediction toward Business (0.05 to 0.09 each). The word "AFP" (a news agency name) pushed against Business with weight 0.30, but it was not enough. The mistake is understandable because the topic is economic news, and the model relied on many small economic words.
 
-![DistilBERT LIME](docs/Distilbirt%20Lime.png)
 ### LIME Explanation (DistilBERT)
+
+![DistilBERT LIME](docs/Distilbirt%20Lime.png)
+
 **Example 1: correct prediction (Sports)**
 - The model predicted Sports with probability 0.86.
 - Sport words such as "cricket", "series", and "test" pushed the prediction toward Sports.
