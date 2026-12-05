@@ -1,0 +1,11 @@
+datasets==4.8.5
+transformers==5.24.0
+accelerate==1.16.0
+torch==2.14.1+cu130
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+matplotlib==3.10.0
+seaborn==0.13.2
+nltk==3.9.1
+lime==0.2.0.1
