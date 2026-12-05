@@ -84,7 +84,7 @@ We used LIME on RoBERTa-base for one correctly classified article and one wrongl
 
 **Wrong example (true: World, predicted: Business).** The model gave 0.49 to Business and 0.42 to World, so it was not confident. This is a news article about China's inflation, which sits between World and Business. Words like "October", "rate", "sharply" and "economy" pushed the prediction toward Business (0.05 to 0.09 each). The word "AFP" (a news agency name) pushed against Business with weight 0.30, but it was not enough. The mistake is understandable because the topic is economic news, and the model relied on many small economic words.
 
-![Distelbert LIME](docs/Distilbirt Lime.png)
+![Distelbirt LIME](docs/DistilbirtLime.png)
 ### LIME Explanation (DistilBERT)
 **Example 1: correct prediction (Sports)**
 - The model predicted Sports with probability 0.86.
