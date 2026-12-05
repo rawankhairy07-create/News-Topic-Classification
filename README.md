@@ -53,7 +53,7 @@ Results on the 1500-sample test set (macro F1 is the main metric):
 All models reach a similar score. The gap between the best and the lowest macro F1 is about 0.02.
 
 ## 7. Comparison Table
-Results from notebook 99 (sorted by macro F1):
+
 
 | Model | Accuracy | Precision | Recall | Macro F1 | Params (M) | Size (MB) | Train time (s) | Inference (ms/sample) |
 |---|---|---|---|---|---|---|---|---|
@@ -98,11 +98,11 @@ We used LIME on RoBERTa-base for one correctly classified article and one wrongl
 ## Saved Models links
 1.DistelBert:(https://drive.google.com/drive/folders/1USHnWULTdmfKnA7G2MtkCN2M1qX9lPqu?usp=drive_link)
 
-2.electra:()
+2.electra:(https://drive.google.com/drive/folders/1Tc_Yi4-FaJs83Y_bB5og4-ReEGktpwJ3?usp=sharing)
 
 3.roberta:()
 
-4.Bert:()
+4.Bert:(https://drive.google.com/drive/folders/1stgDMmvcMdfk2BWUcrBPUbQI9ckKb8Cy?usp=sharing)
 
 5.MiniLM:(https://drive.google.com/drive/folders/1_JcgAq0GHtMY0wuJari6k80bAfoHD8fY?usp=sharing)
 
