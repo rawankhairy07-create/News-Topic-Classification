@@ -162,7 +162,8 @@ Example response:
 
 The first request for a model is slower because the weights are loaded then.
 
-![Demo](docs/prediction example on business text.png)
+
+![Demo](docs/prediction%20example%20on%20business%20text.png)
 
 
 
