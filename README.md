@@ -66,7 +66,7 @@ All models reach a similar score. The gap between the best and the lowest macro 
 
 
 ## 8. Performance Graphs
-Save these images from the notebooks into `docs/` and keep the links below:
+
 
 ![Comparison charts](docs/comparison_table.png)
 ![Comparison charts](docs/Accuracy_VS_size.png)
