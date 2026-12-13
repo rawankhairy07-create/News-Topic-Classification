@@ -148,17 +148,16 @@ How to run it:
 Example request:
 
 ```
+
 curl -X POST http://127.0.0.1:8000/predict \
   -H "Content-Type: application/json" \
-  -d '{"text": "text": "Apple shares rose after the company reported record profit.",
-                        "model_name": "roberta"
-}'
+  -d '{"text": "Apple shares rose after the company reported record profit.", "model_name": "roberta"}
 ```
 
 Example response:
 
 ```json
-model": "roberta", "label": "business", "confidence": 0.5391, "latency_ms": 238.0}
+model": "roberta", "label": "Business", "confidence": 0.5391, "latency_ms": 238.0}
 ```
 
 The first request for a model is slower because the weights are loaded then.
