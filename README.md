@@ -123,3 +123,46 @@ We used LIME on RoBERTa-base for one correctly classified article and one wrongl
 5.MiniLM:(https://drive.google.com/drive/folders/1_JcgAq0GHtMY0wuJari6k80bAfoHD8fY?usp=sharing)
 
 
+## 11. Bonus: FastAPI Service
+
+A small FastAPI service serves the trained models for single-article
+prediction. The code is in `app.py` and the page in `index.html`.
+
+- `GET /` returns the demo page.
+- `GET /health` returns the service status and the loaded models.
+- `POST /predict` takes JSON `{"text": "...", "model_name": "roberta"}` and
+  returns `{"model", "label", "confidence", "latency_ms"}`.
+- `model_name` is one of `roberta`, `bert`, `distilbert`, `electra`,
+  `minilm`. The default is `roberta`, the best model in section 6.
+
+How to run it:
+
+1. Download the model folders from the Drive links above.
+2. Put each one inside a `models/` folder at the repo root, named
+   `models/roberta`, `models/bert`, `models/distilbert`, `models/electra`,
+   `models/minilm`.
+3. `pip install -r requirements.txt` (this installs fastapi and uvicorn).
+4. `uvicorn app:app --host 0.0.0.0 --port 8000`
+5. Open `http://127.0.0.1:8000`.
+
+Example request:
+
+```
+curl -X POST http://127.0.0.1:8000/predict \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Apple shares rose after the company reported record profit.", "model_name": "roberta"}'
+```
+
+Example response:
+
+```json
+{"model": "roberta", "label": "Business", "confidence": 0.97, "latency_ms": 41.2}
+```
+
+The first request for a model is slower because the weights are loaded then.
+
+
+
+
+
+
