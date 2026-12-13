@@ -164,5 +164,21 @@ The first request for a model is slower because the weights are loaded then.
 
 
 
+## 12.Bonus: Quantization
+
+The best model (RoBERTa-base) was also converted to 8-bit integers with PyTorch dynamic quantization (torch.ao.quantization.quantize_dynamic on the Linear layers). The weights are not retrained: the same trained model is converted and then evaluated on the same 1500 test articles.
+
+| Model | Size (MB) | Accuracy | Macro F1 | CPU latency (ms/sample) |
+|---|---|---|---|---|
+| RoBERTa-base fp32 | 498.66 | 0.9013 | 0.9014 | 160.01 |
+| RoBERTa-base int8 (dynamic) | 242.14 | 0.8973 | 0.8974 | 191.17 |
+
+The script that produces these numbers is bonus_quantize.py and it prints them as JSON. Latency is measured on CPU with batch size 1, because dynamic quantization speeds up CPU inference and is not used on the GPU. These milliseconds are therefore not comparable with the GPU numbers in section 7.
+
+What the numbers show: quantization halved the model size (498.66 to 242.14 MB) at a cost of 0.4 accuracy points (0.9013 to 0.8973). CPU latency did not improve on this machine (160.01 to 191.17 ms per sample). Dynamic quantization converts only the Linear layers, so the embeddings and attention stay in fp32 and the per-layer quantize and dequantize overhead dominates for 64-token inputs on a shared CPU. A static quantization setup with calibration would be needed to see a speed gain here.
+
+
+
+
 
 
