@@ -29,7 +29,7 @@ Explainability is done with LIME.
 ## 5. How to Run Notebooks
 1. Run `notebooks/01_data_and_baseline.ipynb` first. It loads the data, runs the EDA and preprocessing, saves `train.csv`, `val.csv` and `test.csv`, trains the baseline and saves `baseline.json`.
 2. For each model notebook (DistilBERT, BERT-base, RoBERTa, MiniLM, ELECTRA-small): upload the three CSV files when asked, run all cells, and download the results JSON file at the end.
-3. Run `notebooks/99_comparison.ipynb`: upload the baseline JSON and the five model JSON files, and run all cells. It builds the comparison table and the charts.
+3. Run `notebooks/COMPARISON.ipynb`: upload the baseline JSON and the five model JSON files, and run all cells. It builds the comparison table and the charts.
 
 Same setup for all models (fair comparison):
 - Same train/validation/test split.
