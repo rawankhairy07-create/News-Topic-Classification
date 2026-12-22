@@ -76,6 +76,14 @@ btn.onclick = async () => {
     btn.disabled = false;
   }
 };
+let timer = null;
+const box = document.getElementById("text");
+box.addEventListener("input", () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => {
+    if (box.value.trim()) btn.click();
+  }, 400);
+});
 </script>
 </body>
 </html>
