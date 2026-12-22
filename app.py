@@ -35,6 +35,13 @@ def load_model(name):
     return _cache[name]
 
 
+@app.on_event("startup")
+def _preload():
+    try:
+        load_model("roberta")
+    except Exception as e:
+        print("preload skipped:", e)
+        
 def labels_of(model):
     id2label = getattr(model.config, "id2label", None)
     if id2label and len(id2label) == 4:
